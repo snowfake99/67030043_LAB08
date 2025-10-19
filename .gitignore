@@ -1,2 +1,6 @@
-"build/" 
-"Lab08-67030043/Lab08-67030043/build/" 
+# Ignore ESP-IDF build outputs
+build/
+**/build/
+**/__pycache__/
+**/.vscode/
+**/.DS_Store
